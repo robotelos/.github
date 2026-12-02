@@ -16,6 +16,7 @@ Self-host it, on premises or in your own cloud.
 [![Built with Go](https://img.shields.io/badge/built%20with-Go-14B8A6?style=flat-square&logo=go&logoColor=white)](https://github.com/robotelos/robotelos)
 [![Status: in development](https://img.shields.io/badge/status-in%20development-A5B4FC?style=flat-square&labelColor=0B1020)](https://github.com/robotelos/robotelos/blob/main/docs/README.md)
 
+[**Website**](https://robotelos.dev) ·
 [**The platform**](https://github.com/robotelos/robotelos) ·
 [**Documentation**](https://github.com/robotelos/robotelos/blob/main/docs/README.md) ·
 [**Contribute**](https://github.com/robotelos/robotelos/blob/main/CONTRIBUTING.md)
